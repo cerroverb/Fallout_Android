@@ -17,10 +17,10 @@ Youtube link below:
 
 ### Supported versions:
 * **Fallout 3:**
-  * GoG v1.7.0.3
+  * GOG v1.7.0.3
   * Steam v1.7.0.4 - patched by the [Fallout Anniversary Patcher](https://www.nexusmods.com/fallout3/mods/24913)
 * **Fallout: New Vegas:**
-  * GoG v1.4.0.525
+  * GOG v1.4.0.525
   * Steam v1.4.0.525 - ROW/Non-PCR version
   * Epic Games v1.4.0.1338 - patched by the [Epic Games Patcher](https://www.nexusmods.com/newvegas/mods/81281)
 
