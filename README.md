@@ -1,8 +1,8 @@
+# Fallout for Android
+
 <table>
 <tr>
 <td width="70%" valign="top">
-
-## Fallout for Android
 
 An unofficial "native" Android port of the PC versions of *Fallout: New Vegas* and *Fallout 3*. It should run on any arm64 phone with Vulkan 1.1 and is tested on a Snapdragon device with an Adreno 610 GPU (Retroid Pocket Duo Lite, if anyone is curious).
 
