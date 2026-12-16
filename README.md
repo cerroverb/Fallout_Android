@@ -15,6 +15,12 @@ Youtube link below:
    </a>
 </div>
 
+## Download Statistics
+
+<!-- DOWNLOAD_STATS_START -->
+Loading download statistics...
+<!-- DOWNLOAD_STATS_END -->
+
 ### Supported versions:
 * **Fallout 3:**
   * GOG v1.7.0.3
