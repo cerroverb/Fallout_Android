@@ -1,4 +1,4 @@
-<h1>Fallout for Android <a href="RELEASES.md"><img src="https://img.shields.io/badge/Release_Notes-View-blue"></a></h1>
+# Fallout for Android
 
 <table>
 <tr>
@@ -25,6 +25,10 @@ Youtube link below:
 
 ## Download Statistics
 
+Previous versions have been hidden due to the port's icon used. Older, reworked builds will be made available in the future.
+
+<a href="RELEASES.md"><img src="https://img.shields.io/badge/Release_Notes-View-blue"></a>
+
 <!-- DOWNLOAD_STATS_START -->
 ![Release Downloads](https://img.shields.io/badge/Release%20Downloads-7%2C069-blue)
 
@@ -46,7 +50,6 @@ Youtube link below:
 **Total downloads: 7,069**
 <!-- DOWNLOAD_STATS_END -->
 
-Previous versions have been hidden due to the port's icon used.
 
 </td>
 </tr>
