@@ -1,4 +1,8 @@
-# Fallout for Android
+<table>
+<tr>
+<td width="70%" valign="top">
+
+## Fallout for Android
 
 An unofficial "native" Android port of the PC versions of *Fallout: New Vegas* and *Fallout 3*. It should run on any arm64 phone with Vulkan 1.1 and is tested on a Snapdragon device with an Adreno 610 GPU (Retroid Pocket Duo Lite, if anyone is curious).
 
@@ -9,11 +13,15 @@ This repository contains no game code or data. You need your own copy of the PC 
 Discord: http://discord.gg/df3cK2JCqs
 
 Youtube link below:
+
 <div align="center">
-   <a href="https://www.youtube.com/watch?v=supT1YRPZcw">
-     <img src="https://img.youtube.com/vi/supT1YRPZcw/maxresdefault.jpg" width="75%">
-   </a>
+  <a href="https://www.youtube.com/watch?v=supT1YRPZcw">
+    <img src="https://img.youtube.com/vi/supT1YRPZcw/maxresdefault.jpg" width="100%">
+  </a>
 </div>
+
+</td>
+<td width="30%" valign="top">
 
 ## Download Statistics
 
@@ -35,6 +43,10 @@ Youtube link below:
 
 **Total downloads: 7,035**
 <!-- DOWNLOAD_STATS_END -->
+
+</td>
+</tr>
+</table>
 
 ### Supported versions:
 * **Fallout 3:**
