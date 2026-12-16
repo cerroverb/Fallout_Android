@@ -30,7 +30,7 @@ Previous versions have been hidden due to the icon the .apk used. Older builds w
 <a href="RELEASES.md"><img src="https://img.shields.io/badge/Release_Notes-View-blue"></a>
 
 <!-- DOWNLOAD_STATS_START -->
-<img src="https://img.shields.io/badge/Release%20Downloads-7%2C088-blue" alt="Release Downloads">
+<picture><img src="https://img.shields.io/badge/Release%20Downloads-7%2C088-blue" alt="Release Downloads"></picture>
 
 **Latest version: Version 0.10.5**
 
