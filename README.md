@@ -1,4 +1,4 @@
-# Fallout for Android
+<h1>Fallout for Android <a href="RELEASES.md"><img src="https://img.shields.io/badge/Release_Notes-View-blue"></a></h1>
 
 <table>
 <tr>
