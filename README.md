@@ -18,7 +18,22 @@ Youtube link below:
 ## Download Statistics
 
 <!-- DOWNLOAD_STATS_START -->
-Loading download statistics...
+![Release Downloads](https://img.shields.io/badge/Release%20Downloads-7%2C035-blue)
+
+| Release | Downloads |
+|---|---:|
+| Version 0.10.5 | 432 |
+| Version 0.10.4 | 1,660 |
+| Version 0.10.3 | 1,280 |
+| Version 0.10.2 | 683 |
+| Version 0.1.1 | 2,728 |
+| Version 0.8 | 116 |
+| Version 0.7 | 37 |
+| Version 0.6 | 20 |
+| Version 0.5 | 34 |
+| Test version | 45 |
+
+**Total downloads: 7,035**
 <!-- DOWNLOAD_STATS_END -->
 
 ### Supported versions:
