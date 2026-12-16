@@ -46,6 +46,8 @@ Youtube link below:
 **Total downloads: 7,069**
 <!-- DOWNLOAD_STATS_END -->
 
+Previous versions have been hidden due to the port's icon used.
+
 </td>
 </tr>
 </table>
