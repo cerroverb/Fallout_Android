@@ -74,9 +74,39 @@ APK: `Fallout-0.10.4.apk` (arm64-v8a, Android 9+, Vulkan).
 Each game writes its log and saves to the `port` folder inside its own game folder. Please attach `port/log.txt` from the game's folder to any bug report. If the game crashed, attach `port/log.txt` before starting the game again, or the crash details are replaced.
 
 
+## Version 0.10.5
+
+Tag: `0.10.5` · Downloads: 2514
+
+# Fallout for Android 0.10.5
+
+APK: `Fallout-0.10.5.apk` (arm64-v8a, Android 9+, Vulkan).
+
+Discord: http://discord.gg/df3cK2JCqs
+
+## Performance
+- Faster game code in both games.
+  - Values the game keeps across function calls now stay in the CPU's registers, so they are not reloaded from memory after every call.
+  - Calls through objects (virtual calls) remember their last four destinations at each call site, so repeated calls skip the lookup.
+  - Floating-point maths (the old x87 unit, which both games use a lot) keeps its working values in registers within each block of code.
+  - The game code is compiled and linked with the same options as Skyrim.
+- Faster loading on newer phones. 0.10.4 slowed down reads of game data that isn't neatly aligned in memory, and those reads now take a fast path instead of being caught and emulated one by one.
+
+## Fixed
+- New Vegas stuck on the loading screen. While loading, the game waits for a model to finish loading in the background. Sometimes that load never reports that it finished, and the game waited forever.
+
+## Changed
+- New app icon. Not a very noticeable change but worth mentioning.
+- Support added for Fallout: New Vegas from GOG (version 1.4.0.525).
+
+### Note
+
+Please attach `port/log.txt` from the game's folder to any bug report.
+
+
 ## Version 0.1.1
 
-Tag: `0.1.1` · Downloads: 2729
+Tag: `0.1.1` · Downloads: 2730
 
 # Fallout for Android 0.1.1
 
